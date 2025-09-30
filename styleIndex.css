@@ -1,0 +1,58 @@
+/* Bod */
+body{
+    margin: 10px;
+    background-image: rgb(0, 0, 0);
+}
+
+/* NAVBAR */
+
+.navbar ul{
+    display: flex;
+    gap: 50px;
+    justify-content:flex-end;
+}
+
+.navbar ul li{
+    list-style-type: none;
+}
+
+.navbar ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+/* FORM ADD FILM */
+
+.add_film {
+    color: white;
+}
+
+.add_film form input, textarea{
+    width: 300px;
+    border: none;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+.add_film form select{
+    width: 310px;
+    border: none;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+/* TABLE LIST FILM */
+
+table{
+    color: white;
+    width: 1000px;
+    height: fit-content;
+    width: 100%;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+table tr th, td{
+    border: 1px solid;
+}

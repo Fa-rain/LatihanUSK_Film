@@ -1,0 +1,59 @@
+/* ALL */
+body {
+    margin: 30px;
+    background-image:url(images/publicspeaking.jpg) ;
+    background-repeat: no-repeat;
+    background-size:cover;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+
+
+/* LOGIN and REGISTRATION */
+.logreg {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    width: fit-content;
+    height: fit-content;
+    margin: 50px;
+    padding: 20px;
+    border-radius: 20px;
+    color: white;
+}
+
+.logreg h1{
+    color: rgb(18, 157, 212);
+}
+
+.logreg label{
+    float: left;
+}
+
+
+.logreg label{
+    padding-left: 10px;
+}
+
+.logreg input[type="text"], input[type="password"], input[type="email"]{
+    padding: 5px;
+    width: 400px;
+    margin: 10px;
+    border: none;
+}
+
+
+.logreg input[type="submit"]{
+    border-radius: 10;
+    width: 415px;
+    padding: 5px;
+    background-color: rgb(18, 157, 212);
+    color: white;
+    border: none;
+}
+
+.logreg p a{
+    list-style: none;
+    text-decoration: none;
+    color: rgb(18, 157, 212);
+}
+
